@@ -19,6 +19,7 @@ I teach at [Vidyavardhini's College of Engineering and Technology](https://vcet.
 
 ### Learn with me
 
+- **C programs:** [24 small C programs with comments and sample output](https://github.com/nidhi-divecha/c-programming-examples), for first year students
 - **Lecture PPTs and labs:** [nidhidivecha.wordpress.com](https://nidhidivecha.wordpress.com/)
 - **Video lessons:** [YouTube, @nidhidivecha](https://www.youtube.com/@nidhidivecha)
 
