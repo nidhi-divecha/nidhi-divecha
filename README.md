@@ -21,7 +21,6 @@ I teach at [Vidyavardhini's College of Engineering and Technology](https://vcet.
 
 - **Lecture PPTs and labs:** [nidhidivecha.wordpress.com](https://nidhidivecha.wordpress.com/)
 - **Video lessons:** [YouTube, @nidhidivecha](https://www.youtube.com/@nidhidivecha)
-- **Data analytics projects:** [my earlier GitHub account](https://github.com/nidhidivecha)
 
 ### About me
 
