@@ -1,16 +1,38 @@
-## Hi there 👋
+![Nidhi Divecha, Assistant Professor, Computer Engineering. Learn together. Grow together.](banner.png)
 
-<!--
-**nidhi-divecha/nidhi-divecha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Hello, I'm Nidhi
 
-Here are some ideas to get you started:
+I teach at [Vidyavardhini's College of Engineering and Technology](https://vcet.edu.in/first-year-engineering/ms-nidhi-divecha/), Vasai. I like to make difficult computer topics easy to see and try, so I build small teaching tools and share them here.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Try my simulators
+
+**[COA Simulators](https://nidhi-divecha.github.io/coa-simulators/)** has six simulators for Computer Organization and Architecture. They run in the browser, also on a phone.
+
+| Topic | Open |
+|---|---|
+| Number systems and 2's complement | [Try it](https://nidhi-divecha.github.io/coa-simulators/#1) |
+| Addressing modes | [Try it](https://nidhi-divecha.github.io/coa-simulators/#2) |
+| Pipeline, stalls and forwarding | [Try it](https://nidhi-divecha.github.io/coa-simulators/#3) |
+| Cache mapping | [Try it](https://nidhi-divecha.github.io/coa-simulators/#4) |
+| Amdahl's law | [Try it](https://nidhi-divecha.github.io/coa-simulators/#5) |
+| CPU and GPU | [Try it](https://nidhi-divecha.github.io/coa-simulators/#6) |
+
+### Learn with me
+
+- **Lecture PPTs and labs:** [nidhidivecha.wordpress.com](https://nidhidivecha.wordpress.com/)
+- **Video lessons:** [YouTube, @nidhidivecha](https://www.youtube.com/@nidhidivecha)
+- **Data analytics projects:** [my earlier GitHub account](https://github.com/nidhidivecha)
+
+### About me
+
+- **Teaching:** Programming in C, Computer Organization and Architecture
+- **Interests:** machine learning, deep learning, data analytics
+- **Education:** M.E. in Computer Engineering, University of Mumbai
+- **Certification:** Microsoft Certified: Power BI Data Analyst Associate (PL-300)
+- **Research:** two papers on detecting diabetic retinopathy with deep learning, published under my maiden name, Nidhi Kamothi
+- **Membership:** Life Member, Indian Society for Technical Education (ISTE)
+- **Tools I use:** C, Python, SQL, Power BI, Tableau, Excel
+
+### Contact
+
+[LinkedIn](https://www.linkedin.com/in/nidhi-divecha) | [nidhi.divecha@vcet.edu.in](mailto:nidhi.divecha@vcet.edu.in)
